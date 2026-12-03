@@ -19,6 +19,7 @@
 	throw_back_chance = 10
 	armor_base = /obj/item/clothing/suit/armor/vest/syndie
 	aim_spread = 3
+	medical_supplies = list(/obj/item/stack/medical/bruise_pack = 5, /obj/item/stack/medical/mesh = 2) // Gorlex deserters, who kept their kit
 
 /mob/living/basic/human/ramzi/space
 	in_hardsuit = TRUE
